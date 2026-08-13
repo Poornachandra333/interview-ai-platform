@@ -1,0 +1,27 @@
+# Target build files
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.rar
+
+# IDE and Editor Files
+.idea/
+*.iml
+.vscode/
+*.classpath
+*.project
+.settings/
+
+# OS and System Files
+.DS_Store
+Thumbs.db
+
+# Logs and Environment
+*.log
+.env
+.env.local
+
+# Maven Wrapper binaries (optional)
+.mvn/wrapper/maven-wrapper.jar
