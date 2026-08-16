@@ -88,7 +88,7 @@ Launch the MySQL database and the Spring Boot application in containerized isola
 ```bash
 docker compose up -d
 ```
-The API will be available immediately at `http://localhost:8080`.
+The API will be available immediately at `http://localhost:8081`.
 
 ### Option B: Local Maven Execution
 1. Start local MySQL server or container:
@@ -102,7 +102,7 @@ The API will be available immediately at `http://localhost:8080`.
    ```
 
 3. Open Swagger API Documentation:
-   Visit `http://localhost:8080/swagger-ui.html`
+   Visit `http://localhost:8081/swagger-ui.html`
 
 ---
 
